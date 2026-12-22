@@ -156,7 +156,7 @@ footer p{margin-bottom:5px;opacity:.85}
       <div class="dept">外科<span>普外 · 骨科 · 神外</span></div>
       <div class="dept">妇产科<span>妇科 · 产科</span></div>
       <div class="dept">儿科<span>新生儿 · 门急诊</span></div>
-      <div class="dept">影像科<span>X线 · CT · 超声</span></div>
+          <div class="dept">影像科<span>X线 · CT · 超声</span></div>
       <div class="dept">检验科<span>生化 · 微生物</span></div>
       <div class="dept">中医科<span>针灸 · 康复</span></div>
     </div>
@@ -185,8 +185,7 @@ footer p{margin-bottom:5px;opacity:.85}
       </div>
     </aside>
   </div>
-</section>
-<section class="about">
+</section><section class="about">
   <div class="wrap">
     <div class="sec-h"><h3>医院概况</h3></div>
     <p>陵安市第一人民医院始建于1952年，坐落于陵安市北城安平路，毗邻老城区，承担全市及周边地区的医疗救治与公共卫生任务。医院现设临床、医技科室，配备急诊、住院、影像、检验等医疗服务体系。</p>
