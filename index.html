@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>notepad</title>
+</head>
+<style type="text/css">
+ol,ul{
+display:block;
+list-style-type:none;
+margin:3px;
+}
+</style><body>
+<div>&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="zh-CN"&gt;<br>
+&lt;head&gt;<br>
+&lt;meta charset="UTF-8"&gt;<br>
+&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;<br>
+&lt;title&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498; - &#23448;&#26041;&#32593;&#31449;&lt;/title&gt;<br>
+&lt;style&gt;<br>
+*{margin:0;padding:0;box-sizing:border-box}<br>
+body{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;color:#243238;background:#f2f5f7;line-height:1.6;font-size:14px}<br>
+a{color:inherit;text-decoration:none}<br>
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}<br>
+.top{background:#155a92;color:#dce9f3;font-size:12px}<br>
+.top .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:7px 16px}<br>
+.top b{color:#fff}<br>
+header{background:#fff;border-bottom:3px solid #155a92}<br>
+.head{display:flex;align-items:center;gap:14px;padding:16px 0}<br>
+.mark{width:54px;height:54px;border-radius:6px;background:#155a92;color:#fff;display:flex;align-items:center;justify-content:center;font-family:serif;font-size:26px;font-weight:700}<br>
+.head h1{font-family:serif;font-size:23px;letter-spacing:1px;color:#123}<br>
+.head .en{font-size:10px;color:#7a8a90;letter-spacing:.5px}<br>
+.head .grade{margin-left:auto;font-size:12px;color:#7a8a90;text-align:right}<br>
+nav{background:#155a92}<br>
+nav .wrap{display:flex;flex-wrap:wrap}<br>
+nav a{display:block;padding:12px 18px;color:#fff;font-size:14px}<br>
+nav a.on{background:#0f4674}<br>
+.alert{background:#fff4e5;border-bottom:1px solid #f0d9b5;color:#8a5a00;font-size:13px;padding:8px 16px;display:flex;gap:10px;flex-wrap:wrap}<br>
+.alert b{color:#b33a00}<br>
+.hero{background:#fff;padding:26px 0 30px;border-bottom:1px solid #dfe6ea}<br>
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}<br>
+.hero h2{font-family:serif;font-size:34px;color:#0f4674;letter-spacing:2px}<br>
+.hero .desc{color:#5d6d73;margin:12px 0 18px;font-size:15px}<br>
+.btns{display:flex;gap:10px;flex-wrap:wrap}<br>
+.btn{display:inline-block;padding:11px 22px;border-radius:3px;font-size:14px}<br>
+.btn1{background:#c0392b;color:#fff}<br>
+.btn2{background:#155a92;color:#fff}<br>
+.btn3{background:#eef2f5;color:#155a92;border:1px solid #cfdae2}<br>
+.stats{display:flex;gap:30px;margin-top:22px;flex-wrap:wrap}<br>
+.stats div{font-size:12px;color:#7a8a90}<br>
+.stats strong{display:block;font-family:serif;font-size:24px;color:#155a92}<br>
+.ph{aspect-ratio:16/10;background:repeating-linear-gradient(45deg,#e9eef1,#e9eef1 12px,#dfe6ea 12px,#dfe6ea 24px);display:flex;align-items:center;justify-content:center;color:#93a3a9;font-size:13px;border:1px solid #dfe6ea}<br>
+.quick{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:20px 0}<br>
+.q{background:#fff;border:1px solid #dfe6ea;border-radius:4px;padding:16px 8px;text-align:center;font-size:14px;color:#243238}<br>
+.q small{display:block;color:#7a8a90;font-size:11px;margin-top:4px}<br>
+.sec{padding:22px 0}<br>
+.sec-h{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #155a92;padding-bottom:8px;margin-bottom:16px}<br>
+.sec-h h3{font-family:serif;font-size:20px;color:#0f4674}<br>
+.sec-h a{font-size:12px;color:#155a92}<br>
+.depts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}<br>
+.dept{background:#fff;border:1px solid #dfe6ea;padding:12px 14px;font-size:14px;border-radius:3px}<br>
+.dept span{display:block;font-size:11px;color:#93a3a9;margin-top:3px}<br>
+.two{display:grid;grid-template-columns:1.6fr 1fr;gap:24px}<br>
+.news li{list-style:none;padding:11px 0;border-bottom:1px dashed #dfe6ea;font-size:14px;display:flex;justify-content:space-between;gap:10px}<br>
+.news li span{color:#93a3a9;font-size:12px;flex:none}<br>
+.box{background:#fff;border:1px solid #dfe6ea;border-radius:4px;padding:16px}<br>
+.box h4{font-size:15px;color:#0f4674;margin-bottom:10px}<br>
+.box p{font-size:13px;color:#5d6d73;margin-bottom:8px}<br>
+.box .big{font-size:13px;color:#c0392b;font-weight:600}<br>
+.about{background:#fff;border-top:1px solid #dfe6ea;padding:28px 0}<br>
+.about p{font-size:14px;color:#3c4a50;margin-bottom:10px;max-width:900px}<br>
+.about .nums{display:flex;gap:36px;flex-wrap:wrap;margin-top:18px}<br>
+.about .nums div{font-size:12px;color:#7a8a90}<br>
+.about .nums strong{display:block;font-family:serif;font-size:26px;color:#155a92}<br>
+footer{background:#0f3a5c;color:#c8d6e0;font-size:12px;padding:26px 0 30px}<br>
+footer .cols{display:flex;gap:36px;flex-wrap:wrap;justify-content:space-between}<br>
+footer h5{color:#fff;font-size:13px;margin-bottom:8px}<br>
+footer p{margin-bottom:5px;opacity:.85}<br>
+.fiction{margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15);opacity:.75;line-height:1.7}<br>
+@media(max-width:900px){<br>
+.hero-grid{grid-template-columns:1fr}<br>
+.quick{grid-template-columns:repeat(3,1fr)}<br>
+.depts{grid-template-columns:repeat(2,1fr)}<br>
+.two{grid-template-columns:1fr}<br>
+}<br>
+@media(max-width:520px){.quick{grid-template-columns:repeat(2,1fr)}}<br>
+&lt;/style&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+<br>
+&lt;div class="top"&gt;<br>
+&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;span&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498; &#183; &#23448;&#26041;&#32593;&#31449;&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;span&gt;&#24613;&#35786;&#30005;&#35805;&#65306;&lt;b&gt;0000-1200000&lt;/b&gt;&#65288;&#34394;&#26500;&#65289;&#12288;|&#12288;&#34394;&#26500;&#21465;&#20107;&#20316;&#21697; &#183; &#38750;&#21307;&#30103;&#26426;&#26500;&lt;/span&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/div&gt;<br>
+<br>
+&lt;header&gt;<br>
+&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="head"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="mark"&gt;&#38517;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;h1&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498;&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="en"&gt;LING'AN FIRST PEOPLE'S HOSPITAL&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="grade"&gt;&#19977;&#32423;&#32508;&#21512;&#21307;&#38498;&#65288;&#34394;&#26500;&#65289;&lt;br&gt;&#24314;&#20110; 1952 &#24180;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;nav&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a class="on" href="#"&gt;&#39318;&#39029;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#23601;&#21307;&#26381;&#21153;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#31185;&#23460;&#23548;&#33322;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#19987;&#23478;&#20171;&#32461;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#21307;&#38498;&#27010;&#20917;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#26032;&#38395;&#20844;&#21578;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#21382;&#21490;&#27839;&#38761;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a href="#"&gt;&#32852;&#31995;&#25105;&#20204;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;/nav&gt;<br>
+&lt;/header&gt;<br>
+<br>
+&lt;div class="alert"&gt;<br>
+&nbsp; &lt;span&gt;&lt;b&gt;&#38376;&#35786;&#26102;&#38388;&lt;/b&gt;&#65306;&#21608;&#19968;&#33267;&#21608;&#26085; 8:00&#8211;17:30&lt;/span&gt;<br>
+&nbsp; &lt;span&gt;&lt;b&gt;&#24613;&#35786;&lt;/b&gt;&#65306;24 &#23567;&#26102;&#24320;&#25918;&lt;/span&gt;<br>
+&nbsp; &lt;span&gt;&lt;b&gt;&#20170;&#26085;&#20844;&#21578;&lt;/b&gt;&#65306;&#32769;&#38498;&#21306;&#37096;&#20998;&#21382;&#21490;&#26723;&#26696;&#25968;&#23383;&#21270;&#25972;&#29702;&#24037;&#20316;&#24050;&#21551;&#21160;&#65292;&#26399;&#38388;&#37096;&#20998;&#21382;&#21490;&#36164;&#26009;&#26242;&#19981;&#23545;&#22806;&#26597;&#38405;&#12290;&lt;/span&gt;<br>
+&lt;/div&gt;<br>
+<br>
+&lt;section class="hero"&gt;<br>
+&nbsp; &lt;div class="wrap hero-grid"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;h2&gt;&#23432;&#25252;&#38517;&#23433;&lt;/h2&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="desc"&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498;&#22987;&#24314;&#20110;1952&#24180;&#65292;&#22352;&#33853;&#20110;&#38517;&#23433;&#24066;&#21271;&#22478;&#65292;&#27607;&#37051;&#32769;&#22478;&#21306;&#65292;&#26159;&#38598;&#21307;&#30103;&#12289;&#25945;&#23398;&#12289;&#31185;&#30740;&#12289;&#39044;&#38450;&#20110;&#19968;&#20307;&#30340;&#24066;&#32423;&#19977;&#32423;&#32508;&#21512;&#21307;&#38498;&#12290;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="btns"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a class="btn btn1" href="#"&gt;&#39044;&#32422;&#25346;&#21495;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a class="btn btn2" href="#"&gt;&#38376;&#35786;&#25351;&#21335;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;a class="btn btn3" href="#"&gt;&#24613;&#35786;&#20837;&#21475;&lt;/a&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="stats"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;1952&lt;/strong&gt;&#24314;&#38498;&#24180;&#20221;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;24h&lt;/strong&gt;&#24613;&#35786;&#24320;&#25918;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;28&lt;/strong&gt;&#20020;&#24202;&#21307;&#25216;&#31185;&#23460;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;620&lt;/strong&gt;&#32534;&#21046;&#24202;&#20301;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="ph"&gt;&#20027;&#35270;&#35273;&#20301;&#32622; / &#21307;&#38498;&#20027;&#27004;&#29031;&#29255;&lt;/div&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/section&gt;<br>
+<br>
+&lt;section class="sec"&gt;<br>
+&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="quick"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="q"&gt;&#39044;&#32422;&#25346;&#21495;&lt;small&gt;&#22312;&#32447;&#39044;&#32422;&lt;/small&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="q"&gt;&#25253;&#21578;&#26597;&#35810;&lt;small&gt;&#26816;&#39564;&#26816;&#26597;&lt;/small&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="q"&gt;&#38376;&#35786;&#25490;&#29677;&lt;small&gt;&#19987;&#23478;&#20986;&#35786;&lt;/small&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="q"&gt;&#20303;&#38498;&#26381;&#21153;&lt;small&gt;&#20837;&#38498;&#39035;&#30693;&lt;/small&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="q"&gt;&#21307;&#20445;&#26381;&#21153;&lt;small&gt;&#25919;&#31574;&#25351;&#21335;&lt;/small&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="q"&gt;&#25237;&#35785;&#24314;&#35758;&lt;small&gt;&#38498;&#21153;&#21453;&#39304;&lt;/small&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/section&gt;<br>
+<br>
+&lt;section class="sec"&gt;<br>
+&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="sec-h"&gt;&lt;h3&gt;&#31185;&#23460;&#23548;&#33322;&lt;/h3&gt;&lt;a href="#"&gt;&#20840;&#37096;&#31185;&#23460; &#8250;&lt;/a&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="depts"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#24613;&#35786;&#31185;&lt;span&gt;24&#23567;&#26102;&#24320;&#25918;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#20869;&#31185;&lt;span&gt;&#24515;&#34880;&#31649; &#183; &#21628;&#21560; &#183; &#28040;&#21270;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#22806;&#31185;&lt;span&gt;&#26222;&#22806; &#183; &#39592;&#31185; &#183; &#31070;&#22806;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#22919;&#20135;&#31185;&lt;span&gt;&#22919;&#31185; &#183; &#20135;&#31185;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#20799;&#31185;&lt;span&gt;&#26032;&#29983;&#20799; &#183; &#38376;&#24613;&#35786;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#24433;&#20687;&#31185;&lt;span&gt;X&#32447; &#183; CT &#183; &#36229;&#22768;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#26816;&#39564;&#31185;&lt;span&gt;&#29983;&#21270; &#183; &#24494;&#29983;&#29289;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="dept"&gt;&#20013;&#21307;&#31185;&lt;span&gt;&#38024;&#28792; &#183; &#24247;&#22797;&lt;/span&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/section&gt;<br>
+<br>
+&lt;section class="sec"&gt;<br>
+&nbsp; &lt;div class="wrap two"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="sec-h"&gt;&lt;h3&gt;&#26032;&#38395;&#20844;&#21578;&lt;/h3&gt;&lt;a href="#"&gt;&#26356;&#22810; &#8250;&lt;/a&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;ul class="news"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt;&lt;a href="#"&gt;&#25105;&#38498;&#24320;&#23637;&#20908;&#23395;&#24515;&#33041;&#34880;&#31649;&#30142;&#30149;&#38450;&#27835;&#20041;&#35786;&#27963;&#21160;&lt;/a&gt;&lt;span&gt;2024-11-02&lt;/span&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt;&lt;a href="#"&gt;&#20851;&#20110;&#32769;&#38498;&#21306;&#37096;&#20998;&#21382;&#21490;&#26723;&#26696;&#25968;&#23383;&#21270;&#25972;&#29702;&#24037;&#20316;&#30340;&#35828;&#26126;&lt;/a&gt;&lt;span&gt;2024-10-18&lt;/span&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt;&lt;a href="#"&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498;2024&#24180;&#24230;&#25307;&#32856;&#20844;&#21578;&lt;/a&gt;&lt;span&gt;2024-09-27&lt;/span&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt;&lt;a href="#"&gt;&#25105;&#38498;&#32452;&#32455;&#24320;&#23637;&#28040;&#38450;&#23433;&#20840;&#24212;&#24613;&#28436;&#32451;&lt;/a&gt;&lt;span&gt;2024-09-05&lt;/span&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;li&gt;&lt;a href="#"&gt;&#20851;&#20110;&#38376;&#35786;&#37096;&#20998;&#31185;&#23460;&#35843;&#25972;&#20986;&#35786;&#26102;&#38388;&#30340;&#36890;&#30693;&lt;/a&gt;&lt;span&gt;2024-08-21&lt;/span&gt;&lt;/li&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/ul&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;aside&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class="box"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;h4&gt;&#38376;&#35786;&#20449;&#24687;&lt;/h4&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#38376;&#35786;&#26102;&#38388;&#65306;&#21608;&#19968;&#33267;&#21608;&#26085; 8:00&#8211;17:30&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#24613;&#35786;&#65306;24 &#23567;&#26102;&#24320;&#25918;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p class="big"&gt;&#38498;&#24635;&#26426;&#65306;0000-0000000&#65288;&#34394;&#26500;&#65289;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p style="font-size:12px;margin-top:10px;opacity:.8"&gt;&#26412;&#39029;&#20449;&#24687;&#20026;&#34394;&#26500;&#21465;&#20107;&#20869;&#23481;&#65292;&#19981;&#26500;&#25104;&#21307;&#30103;&#25351;&#24341;&#12290;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/aside&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/section&gt;<br>
+&lt;section class="about"&gt;<br>
+&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="sec-h"&gt;&lt;h3&gt;&#21307;&#38498;&#27010;&#20917;&lt;/h3&gt;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;p&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498;&#22987;&#24314;&#20110;1952&#24180;&#65292;&#22352;&#33853;&#20110;&#38517;&#23433;&#24066;&#21271;&#22478;&#23433;&#24179;&#36335;&#65292;&#27607;&#37051;&#32769;&#22478;&#21306;&#65292;&#25215;&#25285;&#20840;&#24066;&#21450;&#21608;&#36793;&#22320;&#21306;&#30340;&#21307;&#30103;&#25937;&#27835;&#19982;&#20844;&#20849;&#21355;&#29983;&#20219;&#21153;&#12290;&#21307;&#38498;&#29616;&#35774;&#20020;&#24202;&#12289;&#21307;&#25216;&#31185;&#23460;&#65292;&#37197;&#22791;&#24613;&#35786;&#12289;&#20303;&#38498;&#12289;&#24433;&#20687;&#12289;&#26816;&#39564;&#31561;&#21307;&#30103;&#26381;&#21153;&#20307;&#31995;&#12290;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;p&gt;&#21307;&#38498;&#22987;&#32456;&#22362;&#25345;&#8220;&#20197;&#20154;&#20026;&#26412;&#12289;&#26381;&#21153;&#27665;&#29983;&#8221;&#30340;&#21150;&#38498;&#23447;&#26088;&#65292;&#25345;&#32493;&#25913;&#21892;&#35786;&#30103;&#29615;&#22659;&#65292;&#25552;&#21319;&#21307;&#30103;&#26381;&#21153;&#27700;&#24179;&#65292;&#20026;&#38517;&#23433;&#24066;&#27665;&#30340;&#20581;&#24247;&#20445;&#39550;&#25252;&#33322;&#12290;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="nums"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;1952&lt;/strong&gt;&#24314;&#38498;&#24180;&#20221;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;28&lt;/strong&gt;&#20020;&#24202;&#21307;&#25216;&#31185;&#23460;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;620&lt;/strong&gt;&#32534;&#21046;&#24202;&#20301;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;&lt;strong&gt;24h&lt;/strong&gt;&#24613;&#35786;&#24320;&#25918;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/section&gt;<br>
+<br>
+&lt;footer&gt;<br>
+&nbsp; &lt;div class="wrap"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="cols"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;h5&gt;&#38517;&#23433;&#24066;&#31532;&#19968;&#20154;&#27665;&#21307;&#38498;&#65288;&#34394;&#26500;&#65289;&lt;/h5&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#22320;&#22336;&#65306;&#38517;&#23433;&#24066;&#21271;&#22478;&#21306;&#23433;&#24179;&#36335; 12 &#21495;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#24635;&#26426;&#65306;0000-0000000&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#24613;&#35786;&#65306;0000-1200000&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;h5&gt;&#24555;&#36895;&#23548;&#33322;&lt;/h5&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#23601;&#21307;&#26381;&#21153; &#183; &#31185;&#23460;&#23548;&#33322;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#26032;&#38395;&#20844;&#21578; &#183; &#21382;&#21490;&#27839;&#38761;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;h5&gt;&#21451;&#24773;&#25552;&#31034;&lt;/h5&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#26412;&#31449;&#19981;&#25552;&#20379;&#22312;&#32447;&#35786;&#30103;&#26381;&#21153;&#12290;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;p&gt;&#22914;&#38656;&#23601;&#21307;&#65292;&#35831;&#21069;&#24448;&#27491;&#35268;&#21307;&#30103;&#26426;&#26500;&#12290;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="fiction"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#26412;&#32593;&#31449;&#20026;&#34394;&#26500;&#21465;&#20107;&#20316;&#21697;&#65288;ARG&#65289;&#65292;&#25152;&#28041;&#21307;&#38498;&#12289;&#22320;&#21517;&#12289;&#20154;&#29289;&#21450;&#20107;&#20214;&#22343;&#20026;&#34394;&#26500;&#65292;&#19982;&#20219;&#20309;&#30495;&#23454;&#21307;&#30103;&#26426;&#26500;&#26080;&#20851;&#65307;&#26412;&#31449;&#19981;&#25552;&#20379;&#20219;&#20309;&#21307;&#30103;&#26381;&#21153;&#65292;&#20134;&#19981;&#26500;&#25104;&#21307;&#30103;&#24314;&#35758;&#12290;&#22914;&#36935;&#32039;&#24613;&#24773;&#20917;&#65292;&#35831;&#32852;&#31995;&#24403;&#22320;&#27491;&#35268;&#21307;&#30103;&#26426;&#26500;&#25110;&#25320;&#25171;&#24613;&#25937;&#30005;&#35805;&#12290;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&nbsp; &lt;/div&gt;<br>
+&lt;/footer&gt;<br>
+<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;</div>
+</body>
+</html>
