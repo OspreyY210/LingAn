@@ -74,14 +74,12 @@ footer p{margin-bottom:5px;opacity:.85}
 </style>
 </head>
 <body>
-
 <div class="top">
   <div class="wrap">
     <span>陵安市第一人民医院 · 官方网站</span>
     <span>急诊电话：<b>0000-1200000</b>（虚构）　|　虚构叙事作品 · 非医疗机构</span>
   </div>
 </div>
-
 <header>
   <div class="wrap">
     <div class="head">
@@ -106,13 +104,11 @@ footer p{margin-bottom:5px;opacity:.85}
     </div>
   </nav>
 </header>
-
 <div class="alert">
   <span><b>门诊时间</b>：周一至周日 8:00–17:30</span>
   <span><b>急诊</b>：24 小时开放</span>
   <span><b>今日公告</b>：老院区部分历史档案数字化整理工作已启动，期间部分历史资料暂不对外查阅。</span>
 </div>
-
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
@@ -133,7 +129,6 @@ footer p{margin-bottom:5px;opacity:.85}
     <div class="ph">主视觉位置 / 医院主楼照片</div>
   </div>
 </section>
-
 <section class="sec">
   <div class="wrap">
     <div class="quick">
@@ -146,7 +141,6 @@ footer p{margin-bottom:5px;opacity:.85}
     </div>
   </div>
 </section>
-
 <section class="sec">
   <div class="wrap">
     <div class="sec-h"><h3>科室导航</h3><a href="#">全部科室 ›</a></div>
@@ -162,7 +156,6 @@ footer p{margin-bottom:5px;opacity:.85}
     </div>
   </div>
 </section>
-
 <section class="sec">
   <div class="wrap two">
     <div>
@@ -224,6 +217,5 @@ footer p{margin-bottom:5px;opacity:.85}
     </div>
   </div>
 </footer>
-
 </body>
 </html>
